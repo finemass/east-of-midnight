@@ -1,0 +1,5 @@
+/* Typefaces of the East of Midnight manual. SIL Open Font License 1.1: the OFL-*.txt files here. */
+@font-face{font-family:'ET';font-weight:400;font-display:swap;src:url(text-400.woff2) format('woff2')}
+@font-face{font-family:'ET';font-weight:500 700;font-display:swap;src:url(text-500.woff2) format('woff2')}
+@font-face{font-family:'EL';font-weight:700;font-display:swap;src:url(head.woff2) format('woff2')}
+@font-face{font-family:'EH';font-display:swap;src:url(han.woff2) format('woff2')}
