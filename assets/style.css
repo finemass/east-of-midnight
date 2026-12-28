@@ -125,6 +125,14 @@ footer { width: min(88vw, 1240px); margin: 9vh auto 0; padding: 0 0 9vh; color: 
 }
 @media (min-aspect-ratio: 68/100) and (max-aspect-ratio: 100/100) { .title { --b: calc(var(--mid) - 296 * min(100vw / 663, var(--mid) / 390)); } .lt.left { width: auto; height: min(21.9vw, calc(var(--b) - 44px)); aspect-ratio: 310 / 112; }
   .title .ways { top: 4px; right: 24px; font-size: 18px; } .vibe .say > div { display: grid; grid-template: auto auto 1fr / 1.15fr 1fr; gap: 0 5vw; align-items: start; padding: 4vh 5.4vw 0; } html[lang] .vibe h2 { font-size: 8.4vw; } .vibe .say p { font-size: 18.5px; } .vibe .pace { grid-column: 2; grid-row: 1 / 3; align-self: end; margin: 0; width: auto; } .vibe .say > div::before { background: linear-gradient(rgba(10, 6, 3, .62), rgba(10, 6, 3, .44) 17%, rgba(10, 6, 3, 0) 26%); } }
+/* one stop back, one stop on: two small buttons at the edges of the screen */
+#turn button { position: fixed; z-index: 4; top: 64%; width: 44px; height: 44px; margin-top: -22px; padding: 0; border: 1px solid rgba(241, 226, 195, .34); border-radius: 50%; background: rgba(12, 8, 5, .50); color: var(--cream); cursor: pointer; opacity: .82; transition: opacity .35s, background .35s, border-color .35s; -webkit-tap-highlight-color: transparent; touch-action: manipulation; } #turn button[hidden] { display: none; }
+#turn .back { left: max(14px, env(safe-area-inset-left)); } #turn .next { right: max(14px, env(safe-area-inset-right)); } #turn svg { display: block; width: 20px; height: 20px; margin: auto; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+@media (hover: hover) { #turn button:hover { opacity: 1; background: rgba(12, 8, 5, .78); border-color: var(--saffron); } } #turn button:focus-visible { opacity: 1; outline-offset: 3px; border-radius: 50%; } #turn button:active { background: rgba(226, 160, 63, .30); }
+.going #turn button { opacity: 0; pointer-events: none; }
+@media (max-aspect-ratio: 100/100), (max-height: 560px) { #turn button { top: 45%; width: 40px; height: 40px; margin-top: -20px; } #turn button::after { content: ""; position: absolute; inset: -4px; } #turn .back { left: max(8px, env(safe-area-inset-left)); } #turn .next { right: max(8px, env(safe-area-inset-right)); } }
+/* a phone held sideways has words along its left edge: both buttons stand at the lower right */
+@media (max-height: 560px) and (min-aspect-ratio: 100/100) { #turn button { top: auto; bottom: 14px; margin: 0; } #turn .back { left: auto; right: calc(max(8px, env(safe-area-inset-right)) + 54px); } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; transition-duration: .01ms !important; } #go::before { opacity: .7; } #go::after { transform: translateX(-50%) scaleX(1); } #room, #room canvas { transition-duration: .4s !important; } }
 @media print { #room, #intro, .pace { display: none; } }
 
