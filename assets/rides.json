@@ -1,0 +1,10 @@
+{
+ "rides": [
+  {"ride": 1, "from": "intro", "to": "hero", "form": "wide", "file": "ride-1-wide-c77c51a2.mp4", "present": 163, "total": 163, "fps": 48, "width": 1600, "height": 1000, "bytes": 6198607, "sha256": "c77c51a2010d3d37e2859d249c315daa50d9522612e56eda0499a171e60f595e"},
+  {"ride": 2, "from": "hero", "to": "wah", "form": "wide", "file": "ride-2-wide-17ed6743.mp4", "present": 300, "total": 300, "fps": 48, "width": 1600, "height": 1000, "bytes": 8295244, "sha256": "17ed6743b3d7e4e7199014faec9f4a35e61ad682ae5babdc650ed669a4caeca3"},
+  {"ride": 3, "from": "wah", "to": "fuzz", "form": "wide", "file": "ride-3-wide-8c4fc227.mp4", "present": 169, "total": 169, "fps": 48, "width": 1600, "height": 1000, "bytes": 6265003, "sha256": "8c4fc227c3860ec6cd098b4302f91df4b3c91f1772ce94774ed78c2a7cf5b821"},
+  {"ride": 4, "from": "fuzz", "to": "octave", "form": "wide", "file": "ride-4-wide-c9c9c76c.mp4", "present": 365, "total": 365, "fps": 48, "width": 1600, "height": 1000, "bytes": 11170634, "sha256": "c9c9c76cd3e5c0b24df00c69791f5138e5fc5ad0fef86d9d33ee9d4eb845303d"},
+  {"ride": 5, "from": "octave", "to": "vibe", "form": "wide", "file": "ride-5-wide-d72dc9f2.mp4", "present": 300, "total": 300, "fps": 48, "width": 1600, "height": 1000, "bytes": 8343324, "sha256": "d72dc9f2efb222af5bb00e4c3d579b3d1e9b1c8f763473f65230376fa43d9d8c"},
+  {"ride": 6, "from": "vibe", "to": "amp", "form": "wide", "file": "ride-6-wide-e6342ff7.mp4", "present": 234, "total": 234, "fps": 48, "width": 1600, "height": 1000, "bytes": 6266828, "sha256": "e6342ff7e3039edaecd3c9f7f1bd6551a11167fd75d8e682b6902dc5e01edfe5"}
+ ]
+}
