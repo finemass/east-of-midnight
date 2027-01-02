@@ -131,7 +131,7 @@ footer { width: min(88vw, 1240px); margin: 9vh auto 0; padding: 0 0 9vh; color: 
 @media (max-aspect-ratio: 100/100), (max-height: 560px) { #turn button { top: 45%; width: 40px; height: 40px; margin-top: -20px; } #turn button::after { content: ""; position: absolute; inset: -4px; } #turn .back { left: max(8px, env(safe-area-inset-left)); } #turn .next { right: max(8px, env(safe-area-inset-right)); } }
 /* a phone held sideways has words along its left edge: both buttons stand at the lower right */
 @media (max-height: 560px) and (min-aspect-ratio: 100/100) { #turn button { top: auto; bottom: 14px; margin: 0; } #turn .back { left: auto; right: calc(max(8px, env(safe-area-inset-right)) + 54px); } }
-@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; transition-duration: .01ms !important; } #go::before { opacity: .7; } #go::after { transform: translateX(-50%) scaleX(1); } }
+@media (prefers-reduced-motion: reduce) { html:not(.films) *, html:not(.films) *::before, html:not(.films) *::after { animation-duration: .01ms !important; animation-delay: 0s !important; transition-duration: .01ms !important; } #go::before { opacity: .7; } #go::after { transform: translateX(-50%) scaleX(1); } }
 @media print { #room, #intro, .pace { display: none; } }
 
 /* on a screen wider than the pictures the amplifier grows with the width: the words beside it step aside by as much (--e) */
@@ -170,6 +170,12 @@ footer { font-family: "Midnight Text", "Midnight Sign", sans-serif; }
 .js:not(.ready) main { transition: none; }
 /* at a later stop the button itself fills while its film is on the way */
 .waiting #turn .next { opacity: 1; border-color: var(--saffron); background: conic-gradient(rgba(226, 160, 63, .55) calc(var(--load, 0) * 360deg), rgba(12, 8, 5, .72) 0); }
+/* less motion on this device: the words and the button for the films; it lies at the top of the page and scrolls away with it */
+#filmchoice { position: absolute; z-index: 5; left: 50%; top: 20px; display: flex; align-items: center; gap: 16px; width: max-content; max-width: min(92vw, 720px); padding: 10px 12px 10px 20px; border: 1px solid rgba(226, 160, 63, .5); border-radius: 6px; background: rgba(9, 5, 3, .86); color: var(--cream); transform: translateX(-50%); }
+#filmchoice p { margin: 0; font-size: 17px; line-height: 1.45; } #filmchoice button { flex: 0 0 auto; min-height: 44px; padding: 8px 20px; border: 1px solid var(--saffron); border-radius: 4px; background: var(--saffron); color: #1a0f06; font: 600 17px/1.3 var(--text); cursor: pointer; } #filmchoice button:hover { background: #f0b65c; } #filmchoice button:focus-visible { outline: 2px solid var(--cream); outline-offset: 3px; }
+.films #filmchoice { top: 12px; left: 16px; padding: 0; border: 0; background: none; transform: none; } .films #filmchoice button { padding: 8px 14px; border-color: rgba(244, 228, 193, .35); background: rgba(9, 5, 3, .6); color: var(--cream); font-weight: 400; font-size: 15px; }
+@media (max-width: 720px) { .calm #filmchoice { top: 58px; flex-direction: column; gap: 10px; padding: 14px 18px; text-align: center; } }
+@media print { #filmchoice { display: none; } }
 /* the row of slides with pictures of the 3D room: no veil over them (same light as the stops), an upright picture on phones, the slides keep the size they had as seven */
 .frame picture { display: contents; } .frame.plain::after { content: none; }
 @media (max-aspect-ratio: 68/100) { .frame.up { aspect-ratio: 4 / 5; } }
